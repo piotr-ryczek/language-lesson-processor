@@ -1,0 +1,1 @@
+["I would like to test the quality of the system and see if Whisper is working.","Also checking my English, how good is it and how I will be able to transcript it.","Let me check, maybe I will just mumble a bit, make it a bit worse and see if it also will be able to transcript it."]
